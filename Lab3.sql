@@ -13,7 +13,7 @@ FROM departments d
 RIGHT JOIN laboratories l
     ON d.department_id = l.department_id;
 
--- Определение нарушения ссылочной целосности
+-- Поиск нарушения ссылочной целосности
 SELECT
     l.*,
     d.*
